@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Jay Kumar Yadav | Pipara-6, Ratauli",
+  "description": "Official clinic website for Dr. Jay Kumar Yadav in Pipara-6, Ratauli, Nepal. View OPD timings, clinic services, 2027 appointment booking calendar, health tips, and contact details in English and Nepali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
